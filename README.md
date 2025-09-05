@@ -55,8 +55,6 @@ The goal is to later improve performance using **transfer learning** with pretra
 ## 📂 Project Files  
 
 - `teeth_classification.ipynb` → Main notebook (preprocessing, training, evaluation).  
-- `best_teeth_model.h5` → Saved trained model (baseline from scratch).  
-- `Teeth DataSet.zip` → Dataset (7 teeth categories).  
 - `Task.pdf` → Project task description.  
 - `README.md` → Project documentation.  
 
