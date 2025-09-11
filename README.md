@@ -55,3 +55,14 @@ streamlit run app.py
 |------------------|------------------|---------------|-----------|
 | From Scratch     | Simplified VGG16 | ~97.3%        | ~0.082    |
 | Transfer Learning| MobileNetV2      | **99.12%**    | ~0.07     |
+
+## 📂 Project Structure  
+
+```plaintext
+📁 notebooks  
+ ┣ 📓 teeth_classification_from_scratch.ipynb    # CNN from scratch  
+ ┣ 📓 teeth_classification_PretrainedModel.ipynb # MobileNetV2 + fine-tuning  
+📄 app.py                                        # Streamlit web app  
+📄 Task.pdf                                      # Project description  
+📄 README.md                                     # Documentation  
+
