@@ -48,10 +48,11 @@ A web interface was developed using **Streamlit** to allow users to upload denta
 Run locally with:  
 ```bash
 streamlit run app.py
-
+```
 ## 📊 Performance Comparison  
 
 | Approach         | Model             | Test Accuracy | Test Loss |
 |------------------|------------------|---------------|-----------|
 | From Scratch     | Simplified VGG16 | ~97.3%        | ~0.082    |
+
 | Transfer Learning| MobileNetV2      | **99.12%**    | ~0.07     |
