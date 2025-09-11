@@ -54,5 +54,4 @@ streamlit run app.py
 | Approach         | Model             | Test Accuracy | Test Loss |
 |------------------|------------------|---------------|-----------|
 | From Scratch     | Simplified VGG16 | ~97.3%        | ~0.082    |
-
 | Transfer Learning| MobileNetV2      | **99.12%**    | ~0.07     |
